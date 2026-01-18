@@ -1,0 +1,44 @@
+.learning-artifacts {
+  padding: 70px 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.learning-artifacts h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #1e293b;
+  text-align: center;
+}
+
+.artifact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.artifact-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.artifact-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.artifact-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+.artifact-card span {
+  font-size: 13px;
+  color: #2563eb;
+  font-weight: 500;
+}

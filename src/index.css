@@ -11,3 +11,40 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  cursor: none;
+}
+
+
+.custom-cursor {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #0f172a;
+  background-color: rgba(15, 23, 42, 0.08);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  z-index: 9999;
+}
+
+
+.section {
+  padding: 80px 20px;
+}
+
+.section-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}

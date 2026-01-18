@@ -1,0 +1,52 @@
+.student-details {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  background-color: #f9fafb;
+}
+
+.student-card {
+  display: flex;
+  gap: 40px;
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  max-width: 900px;
+  width: 100%;
+}
+
+.student-image img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #1e293b;
+}
+
+.student-info h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.student-info p {
+  margin: 6px 0;
+  color: #374151;
+  font-size: 15px;
+}
+
+.student-tags {
+  margin-top: 15px;
+}
+
+.student-tags span {
+  display: inline-block;
+  margin-right: 10px;
+  margin-bottom: 8px;
+  padding: 6px 12px;
+  background-color: #e5e7eb;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #111827;
+}

@@ -1,0 +1,20 @@
+.reflections {
+  padding: 60px;
+  background-color: #f9f9f9;
+}
+
+.reflections h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.reflection-content {
+  max-width: 900px;
+  margin: auto;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.reflection-content p {
+  margin-bottom: 16px;
+}

@@ -1,0 +1,27 @@
+.faculty-feedback {
+  padding: 60px;
+  background-color: #f8f9fc;
+}
+
+.faculty-feedback h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.feedback-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.section-wrapper {
+  max-width: 900px;
+  margin: auto;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.section-wrapper p {
+  margin-bottom: 16px;
+}
